@@ -5,4 +5,4 @@ O Essence, desenvolvido pela Software Engineering Method and Theory (SEMAT), é 
 O Kernel Essence é um conjunto leve e simplificado de definições que captura a essência da engenharia de software eficaz e escalável, fornecendo uma base comum para a definição de práticas de desenvolvimento de software que podem ser combinadas e adaptadas às necessidades específicas de diferentes projetos e organizações.
 KISS, Kernel for IoT Systems Security é uma extensão do Kernel Essence para a segurança de sistemas IoT baseado em Threat Modeling.
 
-[Kernel](https://github.com/luisfernandoads/KISS/wiki/kernel)
+[Kernel](https://github.com/luisfernandoads/KISS/wiki/Kernel)
