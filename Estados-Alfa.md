@@ -9,10 +9,10 @@ Os Estados de Alfa relacionados aos Clientes são fundamentais para entender com
 
 Os estados de Alfa do Usuário são:
 
-![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
-
 1. **Reconhecido**: Identificação dos usuários finais que acessarão e utilizarão os dados.
 2. **Envolvido**: Usuários estão cientes do sistema e foram consultados sobre suas necessidades.
 3. **Participante**: Usuários participam ativamente do desenvolvimento, fornecendo feedback.
 4. **Satisfeito**: Usuários estão satisfeitos com a solução desenvolvida e ela atende às suas necessidades.
 5. **Defensor**: Usuários promovem e apoiam a utilização do sistema.
+
+![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
