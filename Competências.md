@@ -1,0 +1,1 @@
+[Competências](https://github.com/lucascampello/EGG/wiki/EGG-Compet%C3%AAncia)
