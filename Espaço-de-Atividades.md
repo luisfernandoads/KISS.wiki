@@ -33,7 +33,24 @@ A seguir será explicado com mais detalhes cada parte que consiste a imagem.
    - Identificar padrões e gerar insights a partir dos dados;
    - Implementar medidas de segurança para proteger os dados.
 
+## Área de Interesse: Esforço
 
+### Gestão de Trabalho e Métodos
 
-
-
+1. **Planejar, executar e concluir trabalho**:
+   - Estabelecer metas e objetivos claros;
+   - Realizar as atividades conforme planejado;
+   - Revisar e validar os resultados.
+   
+2. **Revisar e otimizar trabalho**:
+   - Analisar e identificar melhorias;
+   - Implementar melhorias para aumentar eficiência.
+   
+3. **Definir, implementar e melhorar métodos de trabalho**:
+   - Documentar processos e procedimentos;
+   - Treinar e monitorar a aplicação dos métodos;
+   - Coletar feedback e realizar ajustes.
+   
+4. **Padronizar e avaliar métodos de trabalho**:
+   - Documentar e garantir a conformidade com os procedimentos;
+   - Medir e revisar a eficácia dos métodos implementados.
