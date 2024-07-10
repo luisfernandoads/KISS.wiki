@@ -19,6 +19,11 @@ Para garantir que o sistema desenvolvido atenda às necessidades dos usuários f
 1. **Pesquisa de Usuários**: Habilidade para coletar e analisar as necessidades e expectativas dos usuários.
 2. **Design Centrado no Usuário**: Competência em criar soluções que atendam às necessidades dos usuários.
 3. **Engajamento de Usuários**: Capacidade de envolver os usuários no processo de desenvolvimento e coletar feedback contínuo.
+![Identificado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/1%20Identificado.svg)
+![Instalado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/2%20Instalado.svg)
+![Operacional](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/3%20Operacional.svg)
+![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/4%20Monitorado.svg)
+![Manutenido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/5%20Manutenido.svg)
 
 ### Sensores
 
@@ -31,6 +36,11 @@ Os sensores são uma parte integral de muitos sistemas, coletando dados essencia
 1. **Configuração de Hardware**: Habilidade para instalar e calibrar sensores.
 2. **Manutenção de Hardware**: Capacidade de monitorar e realizar manutenção em sensores.
 3. **Análise de Dados de Sensores**: Competência para interpretar dados coletados de sensores.
+![Usuário](aaaaaaaaaaaaaaaaa)
+![Usuário](aaaaaaaaaaaaaaaaa)
+![Usuário](aaaaaaaaaaaaaaaaa)
+![Usuário](aaaaaaaaaaaaaaaaa)
+![Usuário](aaaaaaaaaaaaaaaaa)
 
 ## Área de Interesse: Solução
 
