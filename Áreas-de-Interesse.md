@@ -2,4 +2,4 @@ A modelagem Essence organiza um sistema de software em três áreas principais d
 
 Cada área aborda aspectos cruciais para o desenvolvimento e operação de um sistema, garantindo que todas as partes interessadas e requisitos sejam adequadamente considerados desde o início do processo de desenvolvimento como pode ser visto na Figura abaixo.
 
-![Modelagem Alfas](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Alfas.svg)
+![Areas de Interesse](https://github.com/luisfernandoads/KISS/blob/be68d22ba5a1edae47ad7c3f3207a0cc3c3b59b3/Modelagem/AreasDeInteresse.png?raw=true)
