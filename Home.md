@@ -6,3 +6,5 @@ O Kernel Essence é um conjunto leve e simplificado de definições que captura 
 KISS, Kernel for IoT Systems Security é uma extensão do Kernel Essence para a segurança de sistemas IoT baseado em Threat Modeling.
 
 [Kernel](https://github.com/luisfernandoads/KISS/wiki/Kernel)
+[Áreas de Interesse](https://github.com/luisfernandoads/KISS/wiki/Áreas-de-Interesse)
+[Alfas](https://github.com/luisfernandoads/KISS/wiki/Alfas)
