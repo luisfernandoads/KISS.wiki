@@ -242,12 +242,12 @@ Os estados de Alfa de Requisitos são:
 
 3. **Validado**: Requisitos foram validados com os clientes para garantir que atendam às necessidades e expectativas.
 
+![Validado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/3%20Validado.svg)
+
 #### Transição de estado alfa: Validado -> Implementado
 * **Traduzir requisitos em especificações técnicas**: Transformar os requisitos validados em especificações técnicas detalhadas que orientem o desenvolvimento e a implementação.
 * **Planejar e priorizar os requisitos**: Desenvolver um plano de implementação que defina a sequência de desenvolvimento com base na prioridade e dependências dos requisitos validados.
 * **Estabelecer critérios de aceitação**: Definir critérios claros para aceitação dos requisitos implementados, garantindo que atendam aos objetivos e expectativas iniciais.
-
-![Validado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/3%20Validado.svg)
 
 4. **Implementado**: Requisitos foram implementados no sistema, assegurando que todas as especificações sejam atendidas, especialmente os requisitos de segurança.
 
