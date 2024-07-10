@@ -20,6 +20,8 @@ Para garantir que o sistema desenvolvido atenda às necessidades dos usuários f
 2. **Design Centrado no Usuário**: Competência em criar soluções que atendam às necessidades dos usuários.
 3. **Engajamento de Usuários**: Capacidade de envolver os usuários no processo de desenvolvimento e coletar feedback contínuo.
 
+***
+
 ### Sensores
 
 Os sensores são uma parte integral de muitos sistemas, coletando dados essenciais para o funcionamento do sistema. É importante garantir que os sensores estejam corretamente instalados, mantidos e que os dados coletados sejam precisos e úteis.
@@ -48,6 +50,8 @@ O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a con
 4. **Implantação de Software**: Habilidade para preparar e realizar a implantação da aplicação em produção.
 5. **Manutenção de Software**: Competência para monitorar e realizar manutenção contínua da aplicação.
 
+***
+
 ### Requisitos
 
 Os requisitos são a base de qualquer projeto de software. É essencial que sejam bem definidos, documentados, validados e gerenciados ao longo do ciclo de vida do projeto para garantir que o produto final atenda às expectativas dos usuários e dos clientes.
@@ -60,6 +64,8 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 2. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
 3. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
 4. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
+
+***
 
 ### Dados
 
@@ -74,6 +80,8 @@ Os dados são fundamentais para a operação de muitos sistemas. É necessário 
 3. **Processamento de Dados**: Capacidade de analisar e transformar dados para extrair informações valiosas.
 4. **Análise de Dados**: Habilidade para identificar padrões e gerar insights a partir dos dados processados.
 5. **Segurança de Dados**: Competência para implementar medidas de segurança para proteger os dados.
+
+***
 
 ## Área de Interesse: Esforço
 
@@ -91,6 +99,8 @@ A gestão do trabalho envolve desde o planejamento inicial até a execução e r
 4. **Análise Pós-Projeto**: Habilidade para identificar melhorias.
 5. **Otimização de Processos**: Competência para implementar melhorias para aumentar eficiência.
 
+***
+
 ### Método de Trabalho
 
 Um método de trabalho bem definido e continuamente melhorado é essencial para garantir que a equipe funcione de maneira eficiente e eficaz. A padronização dos processos ajuda a manter a consistência e a qualidade.
@@ -105,6 +115,7 @@ Um método de trabalho bem definido e continuamente melhorado é essencial para 
 4. **Padronização de Processos**: Habilidade para garantir a conformidade com os procedimentos.
 5. **Avaliação de Processos**: Competência para medir e revisar a eficácia dos métodos implementados.
 
+***
 
 ### Programadores
 
