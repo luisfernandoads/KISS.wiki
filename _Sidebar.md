@@ -7,6 +7,8 @@
 ### [Alfas](https://github.com/luisfernandoads/KISS/wiki/Alfas)
 ### [Estados Alfa](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa)
 > ### [Clientes](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#clientes)
+> > ### [Usuários](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#usuários)
+> > ### [Sensores](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#sensores)
 > ### [Solução](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#solução)
 > ### [Esforços](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#esforços)
 ### [Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
