@@ -24,4 +24,6 @@
 > > ### [Ciclo de Vida da Aplicação e Requisitos](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#ciclo-de-vida-da-aplicação-e-requisitos)
 > > ### [Gestão de Dados](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#gestão-de-dados)
 > ### [Área de Interesse: Esforço](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#área-de-interesse-esforço)
+> > ### [Gestão de Trabalho e Métodos](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#gestão-de-trabalho-e-métodos)
+> > ### [Gestão de Equipes de Programadores(https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#gestão-de-equipes-de-programadores)
 ### [Competências](https://github.com/luisfernandoads/KISS/wiki/Competências)
