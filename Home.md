@@ -5,9 +5,9 @@ O Essence, desenvolvido pela Software Engineering Method and Theory (SEMAT), é 
 O Kernel Essence é um conjunto leve e simplificado de definições que captura a essência da engenharia de software eficaz e escalável, fornecendo uma base comum para a definição de práticas de desenvolvimento de software que podem ser combinadas e adaptadas às necessidades específicas de diferentes projetos e organizações.
 KISS, Kernel for IoT Systems Security é uma extensão do Kernel Essence para a segurança de sistemas IoT baseado em Threat Modeling.
 
-[Kernel](https://github.com/luisfernandoads/KISS/wiki/Kernel)
-[Áreas de Interesse](https://github.com/luisfernandoads/KISS/wiki/Áreas-de-Interesse)
-[Alfas](https://github.com/luisfernandoads/KISS/wiki/Alfas)
-[Estados Alfa](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa)
-[Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
-[Competências](https://github.com/luisfernandoads/KISS/wiki/Competências)
+* [Kernel](https://github.com/luisfernandoads/KISS/wiki/Kernel)
+* [Áreas de Interesse](https://github.com/luisfernandoads/KISS/wiki/Áreas-de-Interesse)
+* [Alfas](https://github.com/luisfernandoads/KISS/wiki/Alfas)
+* [Estados Alfa](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa)
+* [Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
+* [Competências](https://github.com/luisfernandoads/KISS/wiki/Competências)
