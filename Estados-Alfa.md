@@ -36,7 +36,9 @@ Os Estados de Alfa relacionados à Solução são os Cards de Dados, Aplicação
 #### Card de Dados
 ![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
 
+#### Card de Aplicação
 ![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
 
+#### Card de Requisitos
 ![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
 
