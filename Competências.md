@@ -36,7 +36,6 @@ O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a con
 
 ![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Solu%C3%A7%C3%A3o/Aplica%C3%A7%C3%A3o.svg)
 
-
 **Competências Necessárias:**
 
 1. **Análise de Requisitos**: Habilidade para definir e documentar requisitos e design da aplicação.
@@ -63,6 +62,8 @@ O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a con
 
 Os requisitos são a base de qualquer projeto de software. É essencial que sejam bem definidos, documentados, validados e gerenciados ao longo do ciclo de vida do projeto para garantir que o produto final atenda às expectativas dos usuários e dos clientes.
 
+![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Solu%C3%A7%C3%A3o/Requisitos.svg)
+
 **Competências Necessárias:**
 
 1. **Elicitação de Requisitos**: Habilidade para coletar os requisitos.
@@ -88,6 +89,8 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 ### Dados
 
 Os dados são fundamentais para a operação de muitos sistemas. É necessário garantir que os dados sejam coletados, armazenados, processados e analisados de maneira eficaz e segura.
+
+![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Solu%C3%A7%C3%A3o/Dados.svg)
 
 **Competências Necessárias:**
 
