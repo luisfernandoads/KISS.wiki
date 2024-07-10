@@ -11,3 +11,5 @@ Os elementos do Kernel Essence são:
 * [Estados Alfa](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa)
 * [Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
 * [Competências](https://github.com/luisfernandoads/KISS/wiki/Competências)
+
+[Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/%C3%81reas-de-Interesse)
