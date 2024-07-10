@@ -7,17 +7,34 @@ Os Estados de Alfa relacionados aos Clientes são fundamentais para entender com
 
 ### Usuários
 
+![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
+
 Os estados de Alfa do Usuário são:
 
 1. **Reconhecido**: Identificação dos usuários finais que acessarão e utilizarão os dados.
+
+![Reconhecido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/1%20Reconhecido.svg)
+
 2. **Envolvido**: Usuários estão cientes do sistema e foram consultados sobre suas necessidades.
+
+![Envolvido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/2%20Envolvido.svg)
+
 3. **Participante**: Usuários participam ativamente do desenvolvimento, fornecendo feedback.
+
+![Participante](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/3%20Participante.svg)
+
 4. **Satisfeito**: Usuários estão satisfeitos com a solução desenvolvida e ela atende às suas necessidades.
+
+![Satisfeito](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/4%20Satisfeito.svg)
+
 5. **Defensor**: Usuários promovem e apoiam a utilização do sistema.
 
-![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
+![Defensor](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/5%20Defensor.svg)
+
 
 ### Sensores
+
+![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
 
 Os estados de Alfa do Sensor incluem:
 
@@ -27,12 +44,13 @@ Os estados de Alfa do Sensor incluem:
 4. **Monitorado**: Dados dos sensores são monitorados continuamente para garantir precisão.
 5. **Manutenido**: Sensores recebem manutenção regular para assegurar funcionalidade a longo prazo.
 
-![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
 
 ## Solução
 Os Estados de Alfa relacionados à Solução são essenciais para o desenvolvimento e operação do sistema.
 
 ### Dados
+
+![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
 
 Os estados de Alfa de Dados são:
 
@@ -42,9 +60,10 @@ Os estados de Alfa de Dados são:
 4. **Analisado**: Dados processados foram analisados e utilizados para tomadas de decisão.
 5. **Segurado**: Dados estão seguros contra acessos não autorizados e violações.
 
-![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
 
 ### Aplicação
+
+![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
 
 Os estados de Alfa da Aplicação são:
 
@@ -54,9 +73,10 @@ Os estados de Alfa da Aplicação são:
 4. **Implantada**: Aplicação foi implantada no servidor local.
 5. **Mantida**: Aplicação está sendo mantida e atualizada conforme necessário.
 
-![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
 
 ### Requisitos
+
+![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
 
 Os estados de Alfa de Requisitos são:
 
@@ -66,12 +86,13 @@ Os estados de Alfa de Requisitos são:
 4. **Implementado**: Requisitos foram implementados no sistema, assegurando que todas as especificações sejam atendidas, especialmente os requisitos de segurança.
 5. **Monitorado**: Requisitos estão sendo monitorados continuamente para ajustes e atualizações conforme necessário, incluindo medidas adicionais de segurança.
 
-![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
 
 ## Esforços
 Os Estados de Alfa relacionados aos Esforços destacam a importância da equipe e dos processos de trabalho.
 
 ### Programadores
+
+![Programadores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programadores.svg)
 
 Os estados de Alfa dos Programadores são:
 
@@ -81,9 +102,10 @@ Os estados de Alfa dos Programadores são:
 4. **Coordenado**: Equipe trabalha de forma coordenada e eficiente.
 5. **Avaliado**: Desempenho da equipe é avaliado regularmente para melhorias contínuas.
 
-![Programadores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programadores.svg)
 
 ### Trabalho
+
+![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
 
 Os estados de Alfa do Trabalho são:
 
@@ -93,9 +115,10 @@ Os estados de Alfa do Trabalho são:
 4. **Revisado**: Atividades de trabalho são revisadas para identificar melhorias.
 5. **Otimizado**: Práticas de trabalho são otimizadas para melhor desempenho.
 
-![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
 
 ### Método de Trabalho
+
+![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho.svg)
 
 Os estados de Alfa do Método de Trabalho são:
 
@@ -104,7 +127,5 @@ Os estados de Alfa do Método de Trabalho são:
 3. **Melhorado**: Método de trabalho é revisado e melhorado continuamente.
 4. **Padronizado**: Processos são padronizados e documentados.
 5. **Avaliado**: Desempenho do método de trabalho é avaliado e monitorado.
-
-![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho.svg)
 
 [Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Espa%C3%A7o-de-Atividades)
