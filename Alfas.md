@@ -19,4 +19,4 @@ Os relacionamentos entre os Alfas são cruciais para o funcionamento integrado d
 
 Esses relacionamentos destacam a interdependência entre os elementos essenciais do sistema, promovendo uma integração eficaz e um desenvolvimento coordenado.
 
-[Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Alfas)
+[Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa)
