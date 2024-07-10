@@ -29,16 +29,17 @@ Os estados de Alfa do Sensor incluem:
 
 ![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
 
-### Solução
+## Solução
+Os Estados de Alfa relacionados à Solução são essenciais para o desenvolvimento e operação do sistema.
 
-Os Estados de Alfa relacionados à Solução são os Cards de Dados, Aplicação e Requisitos. Eles são essenciais para o desenvolvimento e operação do sistema.
+### Dados
 
-#### Card de Dados
+Os estados de Alfa de Dados são:
+
+1. **Coletado**: Dados estão sendo coletados dos sensores.
+2. **Armazenado**: Dados coletados estão sendo armazenados no servidor local.
+3. **Processado**: Dados armazenados estão sendo processados para análises.
+4. **Analisado**: Dados processados foram analisados e utilizados para tomadas de decisão.
+5. **Segurado**: Dados estão seguros contra acessos não autorizados e violações.
+
 ![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
-
-#### Card de Aplicação
-![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
-
-#### Card de Requisitos
-![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
-
