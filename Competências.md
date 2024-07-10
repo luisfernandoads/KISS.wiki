@@ -64,12 +64,19 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 **Competências Necessárias:**
 
 1. **Elicitação de Requisitos**: Habilidade para coletar e documentar os requisitos.
+
 ![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 2. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
+
 ![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 3. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
+
 ![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 4. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
+
 ![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
 
 ### Dados
@@ -79,10 +86,24 @@ Os dados são fundamentais para a operação de muitos sistemas. É necessário 
 **Competências Necessárias:**
 
 1. **Coleta de Dados**: Habilidade para definir métodos e coletar dados relevantes.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 2. **Armazenamento de Dados**: Competência para implementar mecanismos de armazenamento seguro e eficiente.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 3. **Processamento de Dados**: Capacidade de analisar e transformar dados para extrair informações valiosas.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 4. **Análise de Dados**: Habilidade para identificar padrões e gerar insights a partir dos dados processados.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 5. **Segurança de Dados**: Competência para implementar medidas de segurança para proteger os dados.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
 
 ## Área de Interesse: Esforço
 
@@ -93,10 +114,24 @@ A gestão do trabalho envolve desde o planejamento inicial até a execução e r
 **Competências Necessárias:**
 
 1. **Planejamento de Projetos**: Habilidade para estabelecer metas e objetivos claros.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 2. **Execução de Projetos**: Competência para realizar as atividades conforme planejado.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 3. **Revisão de Projetos**: Capacidade de revisar e validar os resultados.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 4. **Análise Pós-Projeto**: Habilidade para identificar melhorias.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 5. **Otimização de Processos**: Competência para implementar melhorias para aumentar eficiência.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
 
 ### Método de Trabalho
 
@@ -105,10 +140,24 @@ Um método de trabalho bem definido e continuamente melhorado é essencial para 
 **Competências Necessárias:**
 
 1. **Definição de Processos**: Habilidade para documentar processos e procedimentos.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 2. **Implementação de Processos**: Competência para treinar e monitorar a aplicação dos métodos.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 3. **Melhoria Contínua**: Capacidade de coletar feedback e realizar ajustes.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 4. **Padronização de Processos**: Habilidade para garantir a conformidade com os procedimentos.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 5. **Avaliação de Processos**: Competência para medir e revisar a eficácia dos métodos implementados.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
 
 ### Programadores
 
@@ -117,7 +166,21 @@ A equipe de programadores é essencial para o desenvolvimento e manutenção do 
 **Competências Necessárias:**
 
 1. **Formação de Equipes**: Habilidade para recrutar programadores com as habilidades necessárias.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 2. **Treinamento de Equipes**: Competência para fornecer treinamento nas ferramentas e metodologias.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 3. **Engajamento de Equipes**: Capacidade de definir papéis e responsabilidades e incentivar a participação ativa.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 4. **Coordenação de Equipes**: Habilidade para implementar práticas ágeis e monitorar o progresso.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+
 5. **Avaliação de Desempenho**: Competência para realizar avaliações de desempenho e coletar feedback.
+
+![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
