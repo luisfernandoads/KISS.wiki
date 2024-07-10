@@ -1,4 +1,4 @@
-# KISS - Kernel for IoT Systems Security
+# KISS - Kernel for IoT Systems Security 👅🤘🎸🎭
 
 Esta wiki aborda a aplicação da abordagem Essence na modelagem de processos de visando a segurança de sistemas IoT. Essence é uma linguagem de modelagem de métodos ágil e iterativa que oferece uma estrutura sistemática para entender, desenvolver e melhorar processos de software.
 
