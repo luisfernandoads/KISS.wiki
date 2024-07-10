@@ -69,11 +69,24 @@ Os Estados de Alfa relacionados à Solução são essenciais para o desenvolvime
 Os estados de Alfa de Dados são:
 
 1. **Coletado**: Dados estão sendo coletados dos sensores.
+
+![Coletado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/1%20Coletado.svg)
+
 2. **Armazenado**: Dados coletados estão sendo armazenados no servidor local.
+
+![Armazenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/2%20Armazenado.svg)
+
 3. **Processado**: Dados armazenados estão sendo processados para análises.
+
+![Processado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/3%20Processado.svg)
+
 4. **Analisado**: Dados processados foram analisados e utilizados para tomadas de decisão.
+
+![Analisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/4%20Analisado.svg)
+
 5. **Segurado**: Dados estão seguros contra acessos não autorizados e violações.
 
+![Segurado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/5%20Segurado.svg)
 
 ### Aplicação
 
