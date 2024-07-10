@@ -120,11 +120,13 @@ Os dados são fundamentais para a operação de muitos sistemas. É necessário 
 
 A gestão do trabalho envolve desde o planejamento inicial até a execução e revisão das atividades. É importante que o trabalho seja bem organizado e executado de maneira eficiente para alcançar os objetivos do projeto.
 
+![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Esfor%C3%A7o/Trabalho.svg)
+
 **Competências Necessárias:**
 
 1. **Planejamento de Projetos**: Habilidade para estabelecer metas e objetivos claros.
 
-![aaaaaaaaaaaaaaaaaaaaaa](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/1%20Iniciado.svg)
+![Iniciado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/1%20Iniciado.svg)
 
 2. **Execução de Projetos**: Competência para realizar as atividades conforme planejado.
 
@@ -145,6 +147,8 @@ A gestão do trabalho envolve desde o planejamento inicial até a execução e r
 ### Método de Trabalho
 
 Um método de trabalho bem definido e continuamente melhorado é essencial para garantir que a equipe funcione de maneira eficiente e eficaz. A padronização dos processos ajuda a manter a consistência e a qualidade.
+
+![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Esfor%C3%A7o/M%C3%A9todo%20de%20Trabalho.svg)
 
 **Competências Necessárias:**
 
@@ -171,6 +175,8 @@ Um método de trabalho bem definido e continuamente melhorado é essencial para 
 ### Programadores
 
 A equipe de programadores é essencial para o desenvolvimento e manutenção do sistema. É importante que a equipe esteja bem formada, treinada, engajada e coordenada para garantir um desenvolvimento eficiente e de alta qualidade.
+
+![Programadores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Esfor%C3%A7o/Programadores.svg)
 
 **Competências Necessárias:**
 
