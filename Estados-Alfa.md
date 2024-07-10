@@ -20,6 +20,8 @@ Os estados de Alfa do Usuário são:
 * **Realizar entrevistas e pesquisas com os usuários**: Conduzir entrevistas detalhadas com os usuários para entender suas necessidades, desafios e expectativas. Distribuir pesquisas e questionários para coletar dados quantitativos e qualitativos sobre as preferências e experiências dos usuários.
 * **Documentar as necessidades e expectativas dos usuários**: Compilar e organizar todas as informações coletadas durante as entrevistas e pesquisas em um documento de requisitos de usuários. Criar perfis e personas de usuários baseados nas necessidades e expectativas documentadas para guiar o desenvolvimento do sistema.
 
+***
+
 2. **Envolvido**: Usuários estão cientes do sistema e foram consultados sobre suas necessidades.
 
 ![Envolvido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/2%20Envolvido.svg)
@@ -28,6 +30,8 @@ Os estados de Alfa do Usuário são:
 * **Organizar workshops e sessões de feedback com os usuários**: Planejar e realizar workshops interativos onde os usuários possam compartilhar suas experiências e sugerir melhorias. Facilitar sessões de feedback regulares para discutir funcionalidades existentes e novas ideias diretamente com os usuários.
 * **Incluir os usuários em reuniões de planejamento e revisão**: Convidar usuários representativos para participarem de reuniões de planejamento para garantir que suas necessidades e expectativas sejam consideradas desde o início. Incluir os usuários em reuniões de revisão de progresso, onde eles possam fornecer feedback contínuo e acompanhar o desenvolvimento da solução.
 * **Prototipar e validar ideias com os usuários**: Desenvolver protótipos das novas funcionalidades ou melhorias planejadas e apresentá-los aos usuários para validação. Coletar e analisar o feedback dos usuários sobre os protótipos, fazendo ajustes conforme necessário antes de iniciar o desenvolvimento completo.
+
+***
 
 3. **Participante**: Usuários participam ativamente do desenvolvimento, fornecendo feedback.
 
