@@ -18,7 +18,7 @@
 > > ### [Trabalho](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#trabalho)
 > > ### [Método de Trabalho](https://github.com/luisfernandoads/KISS/wiki/Estados-Alfa#método-de-trabalho)
 ### [Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
-> ### [Área de Interesse: Cliente](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#área-de-interesse-solução)
+> ### [Área de Interesse: Cliente](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#área-de-interesse-cliente)
 > ### [Área de Interesse: Solução](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#área-de-interesse-solução)
 > ### [Área de Interesse: Esforço](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades#área-de-interesse-esforço)
 ### [Competências](https://github.com/luisfernandoads/KISS/wiki/Competências)
