@@ -171,20 +171,20 @@ A equipe de programadores é essencial para o desenvolvimento e manutenção do 
 
 1. **Formação de Equipes**: Habilidade para recrutar programadores com as habilidades necessárias.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Formado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/1%20Formado.svg)
 
 2. **Treinamento de Equipes**: Competência para fornecer treinamento nas ferramentas e metodologias.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Treinado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/2%20Treinado.svg)
 
 3. **Engajamento de Equipes**: Capacidade de definir papéis e responsabilidades e incentivar a participação ativa.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Engajado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/3%20Engajado.svg)
 
 4. **Coordenação de Equipes**: Habilidade para implementar práticas ágeis e monitorar o progresso.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Coordenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/4%20Coordenado.svg)
 
 5. **Avaliação de Desempenho**: Competência para realizar avaliações de desempenho e coletar feedback.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/5%20Avaliado.svg)
