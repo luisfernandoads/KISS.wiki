@@ -28,3 +28,14 @@ Os estados de Alfa do Sensor incluem:
 5. **Manutenido**: Sensores recebem manutenção regular para assegurar funcionalidade a longo prazo.
 
 ![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
+
+### Solução
+
+Os Estados de Alfa relacionados à Solução são os Cards de Dados, Aplicação e Requisitos. Eles são essenciais para o desenvolvimento e operação do sistema.
+
+![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
+
+![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
+
+![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
+
