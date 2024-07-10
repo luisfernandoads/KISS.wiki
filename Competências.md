@@ -34,6 +34,8 @@ Os sensores são uma parte integral de muitos sistemas, coletando dados essencia
 
 O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a concepção até a manutenção contínua. É importante garantir que cada etapa seja realizada com qualidade para atender aos requisitos dos usuários e do negócio.
 
+![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Solu%C3%A7%C3%A3o/Aplica%C3%A7%C3%A3o.svg)
+
 
 **Competências Necessárias:**
 
