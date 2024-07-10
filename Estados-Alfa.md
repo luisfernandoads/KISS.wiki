@@ -7,9 +7,9 @@ Os Estados de Alfa relacionados aos Clientes são fundamentais para entender com
 
 ### Usuários
 
-![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
-
 Os estados de Alfa do Usuário são:
+
+![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
 
 1. **Reconhecido**: Identificação dos usuários finais que acessarão e utilizarão os dados.
 2. **Envolvido**: Usuários estão cientes do sistema e foram consultados sobre suas necessidades.
