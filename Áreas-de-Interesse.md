@@ -27,3 +27,17 @@ Cada área aborda aspectos cruciais para o desenvolvimento e operação de um si
 **Protocolos de Comunicação**: Tecnologias e protocolos usados para transmitir dados dos sensores ao servidor, como Wi-Fi, Bluetooth, Zigbee, etc.
 
 **Mecanismos de Segurança**: Medidas de segurança implementadas para proteger os dados coletados, incluindo criptografia, autenticação, controle de acesso, etc.
+
+## Esforços
+
+**Descrição**: Esta área de preocupação representa tudo relativo à equipe e à maneira como eles realizam seu trabalho.
+
+**Equipe de Desenvolvimento**: Engenheiros de software, desenvolvedores de firmware, e outros profissionais responsáveis pelo design e implementação do sistema de monitoramento.
+
+**Equipe de Manutenção**: Técnicos responsáveis pela instalação, calibração, e manutenção dos sensores e do servidor.
+
+**Gestão de Projeto**: Gerentes de projeto e coordenadores que supervisionam o progresso, prazos e qualidade do trabalho realizado.
+
+**Práticas e Processos**: Métodos e práticas adotadas pela equipe para garantir um desenvolvimento eficiente e de alta qualidade, incluindo práticas de DevSecOps, revisões de código, testes de segurança, e compliance com normas e regulamentos de segurança.
+
+**Capacitação e Treinamento**: Programas de treinamento para assegurar que a equipe está atualizada com as melhores práticas de segurança e desenvolvimento de software.
