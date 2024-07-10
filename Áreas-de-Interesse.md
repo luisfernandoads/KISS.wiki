@@ -1,0 +1,1 @@
+[Áreas de Interesse](https://github.com/lucascampello/EGG/wiki/EGG-Area-Interesse)
