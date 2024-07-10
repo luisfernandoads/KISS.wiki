@@ -16,3 +16,15 @@ Os estados de Alfa do Usuário são:
 5. **Defensor**: Usuários promovem e apoiam a utilização do sistema.
 
 ![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
+
+### Sensores
+
+Os estados de Alfa do Sensor incluem:
+
+1. **Identificado**: Todos os sensores necessários foram identificados e especificados.
+2. **Instalado**: Sensores foram instalados no ambiente alvo.
+3. **Operacional**: Sensores estão operando e coletando dados corretamente.
+4. **Monitorado**: Dados dos sensores são monitorados continuamente para garantir precisão.
+5. **Manutenido**: Sensores recebem manutenção regular para assegurar funcionalidade a longo prazo.
+
+![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
