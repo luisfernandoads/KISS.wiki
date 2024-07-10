@@ -43,3 +43,27 @@ Os estados de Alfa de Dados são:
 5. **Segurado**: Dados estão seguros contra acessos não autorizados e violações.
 
 ![Dados](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados.svg)
+
+### Aplicação
+
+Os estados de Alfa da Aplicação são:
+
+1. **Concebida**: Aplicação foi concebida e seu design foi finalizado.
+2. **Desenvolvida**: Aplicação foi desenvolvida e está funcional.
+3. **Testada**: Aplicação foi testada para garantir que atende aos requisitos.
+4. **Implantada**: Aplicação foi implantada no servidor local.
+5. **Mantida**: Aplicação está sendo mantida e atualizada conforme necessário.
+
+![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
+
+### Requisitos
+
+Os estados de Alfa de Requisitos são:
+
+1. **Elicitado**: Requisitos funcionais e não funcionais foram coletados através de entrevistas, workshops e análise de documentos.
+2. **Documentado**: Requisitos foram documentados de forma clara e precisa, incluindo detalhes técnicos e de segurança.
+3. **Validado**: Requisitos foram validados com os clientes para garantir que atendam às necessidades e expectativas.
+4. **Implementado**: Requisitos foram implementados no sistema, assegurando que todas as especificações sejam atendidas, especialmente os requisitos de segurança.
+5. **Monitorado**: Requisitos estão sendo monitorados continuamente para ajustes e atualizações conforme necessário, incluindo medidas adicionais de segurança.
+
+![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
