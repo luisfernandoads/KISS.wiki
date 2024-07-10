@@ -43,24 +43,10 @@ O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a con
 **Competências Necessárias:**
 
 1. **Análise de Requisitos**: Habilidade para definir e documentar requisitos e design da aplicação.
-
-![Concebida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/1%20Concebida.svg)
-
 2. **Desenvolvimento de Software**: Competência em implementar a aplicação conforme os requisitos.
-
-![Desenvolvida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/2%20Desenvolvida.svg)
-
 3. **Testes de Software**: Capacidade de realizar testes unitários, de integração e de sistema.
-
-![Testada](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/3%20Testada.svg)
-
 4. **Implantação de Software**: Habilidade para preparar e realizar a implantação da aplicação em produção.
-
-![Implantada](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/4%20Implantada.svg)
-
 5. **Manutenção de Software**: Competência para monitorar e realizar manutenção contínua da aplicação.
-
-![Mantida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/5%20Mantida.svg)
 
 ### Requisitos
 
@@ -71,22 +57,9 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 **Competências Necessárias:**
 
 1. **Elicitação de Requisitos**: Habilidade para coletar e documentar os requisitos.
-
-![Elicitado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/1%20Elicitado.svg)
-
-![Documentado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/2%20Documentado.svg)
-
 2. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
-
-![Validado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/3%20Validado.svg)
-
 3. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
-
-![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/4%20Implementado.svg)
-
 4. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
-
-![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/5%20Monitorado.svg)
 
 ### Dados
 
@@ -113,24 +86,10 @@ A gestão do trabalho envolve desde o planejamento inicial até a execução e r
 **Competências Necessárias:**
 
 1. **Planejamento de Projetos**: Habilidade para estabelecer metas e objetivos claros.
-
-![Iniciado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/1%20Iniciado.svg)
-
 2. **Execução de Projetos**: Competência para realizar as atividades conforme planejado.
-
-![Executado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/2%20Executado.svg)
-
 3. **Revisão de Projetos**: Capacidade de revisar e validar os resultados.
-
-![Concluido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/3%20Concluido.svg)
-
 4. **Análise Pós-Projeto**: Habilidade para identificar melhorias.
-
-![Revisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/4%20Revisado.svg)
-
 5. **Otimização de Processos**: Competência para implementar melhorias para aumentar eficiência.
-
-![Otimizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/5%20Otimizado.svg)
 
 ### Método de Trabalho
 
@@ -141,24 +100,11 @@ Um método de trabalho bem definido e continuamente melhorado é essencial para 
 **Competências Necessárias:**
 
 1. **Definição de Processos**: Habilidade para documentar processos e procedimentos.
-
-![Definido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/1%20Definido.svg)
-
 2. **Implementação de Processos**: Competência para treinar e monitorar a aplicação dos métodos.
-
-![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/2%20Implementado.svg)
-
 3. **Melhoria Contínua**: Capacidade de coletar feedback e realizar ajustes.
-
-![Melhorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/3%20Melhorado.svg)
-
 4. **Padronização de Processos**: Habilidade para garantir a conformidade com os procedimentos.
-
-![Padronizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/4%20Padronizado.svg)
-
 5. **Avaliação de Processos**: Competência para medir e revisar a eficácia dos métodos implementados.
 
-![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/5%20Avaliado.svg)
 
 ### Programadores
 
@@ -169,21 +115,7 @@ A equipe de programadores é essencial para o desenvolvimento e manutenção do 
 **Competências Necessárias:**
 
 1. **Formação de Equipes**: Habilidade para recrutar programadores com as habilidades necessárias.
-
-![Formado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/1%20Formado.svg)
-
 2. **Treinamento de Equipes**: Competência para fornecer treinamento nas ferramentas e metodologias.
-
-![Treinado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/2%20Treinado.svg)
-
 3. **Engajamento de Equipes**: Capacidade de definir papéis e responsabilidades e incentivar a participação ativa.
-
-![Engajado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/3%20Engajado.svg)
-
 4. **Coordenação de Equipes**: Habilidade para implementar práticas ágeis e monitorar o progresso.
-
-![Coordenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/4%20Coordenado.svg)
-
 5. **Avaliação de Desempenho**: Competência para realizar avaliações de desempenho e coletar feedback.
-
-![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/5%20Avaliado.svg)
