@@ -91,23 +91,23 @@ Os dados são fundamentais para a operação de muitos sistemas. É necessário 
 
 1. **Coleta de Dados**: Habilidade para definir métodos e coletar dados relevantes.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Coletado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/1%20Coletado.svg)
 
 2. **Armazenamento de Dados**: Competência para implementar mecanismos de armazenamento seguro e eficiente.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Armazenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/2%20Armazenado.svg)
 
 3. **Processamento de Dados**: Capacidade de analisar e transformar dados para extrair informações valiosas.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Processado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/3%20Processado.svg)
 
 4. **Análise de Dados**: Habilidade para identificar padrões e gerar insights a partir dos dados processados.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Analisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/4%20Analisado.svg)
 
 5. **Segurança de Dados**: Competência para implementar medidas de segurança para proteger os dados.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Segurado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/5%20Segurado.svg)
 
 ## Área de Interesse: Esforço
 
