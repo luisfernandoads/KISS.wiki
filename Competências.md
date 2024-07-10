@@ -20,12 +20,6 @@ Para garantir que o sistema desenvolvido atenda às necessidades dos usuários f
 2. **Design Centrado no Usuário**: Competência em criar soluções que atendam às necessidades dos usuários.
 3. **Engajamento de Usuários**: Capacidade de envolver os usuários no processo de desenvolvimento e coletar feedback contínuo.
 
-![Reconhecido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/1%20Reconhecido.svg)
-![Envolvido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/2%20Envolvido.svg)
-![Participante](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/3%20Participante.svg)
-![Satisfeito](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/4%20Satisfeito.svg)
-![Defensor](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/5%20Defensor.svg)
-
 ### Sensores
 
 Os sensores são uma parte integral de muitos sistemas, coletando dados essenciais para o funcionamento do sistema. É importante garantir que os sensores estejam corretamente instalados, mantidos e que os dados coletados sejam precisos e úteis.
@@ -37,12 +31,6 @@ Os sensores são uma parte integral de muitos sistemas, coletando dados essencia
 1. **Configuração de Hardware**: Habilidade para instalar e calibrar sensores.
 2. **Manutenção de Hardware**: Capacidade de monitorar e realizar manutenção em sensores.
 3. **Análise de Dados de Sensores**: Competência para interpretar dados coletados de sensores.
-
-![Identificado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/1%20Identificado.svg)
-![Instalado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/2%20Instalado.svg)
-![Operacional](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/3%20Operacional.svg)
-![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/4%20Monitorado.svg)
-![Manutenido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/5%20Manutenido.svg)
 
 ## Área de Interesse: Solução
 
@@ -109,24 +97,10 @@ Os dados são fundamentais para a operação de muitos sistemas. É necessário 
 **Competências Necessárias:**
 
 1. **Coleta de Dados**: Habilidade para definir métodos e coletar dados relevantes.
-
-![Coletado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/1%20Coletado.svg)
-
 2. **Armazenamento de Dados**: Competência para implementar mecanismos de armazenamento seguro e eficiente.
-
-![Armazenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/2%20Armazenado.svg)
-
 3. **Processamento de Dados**: Capacidade de analisar e transformar dados para extrair informações valiosas.
-
-![Processado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/3%20Processado.svg)
-
 4. **Análise de Dados**: Habilidade para identificar padrões e gerar insights a partir dos dados processados.
-
-![Analisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/4%20Analisado.svg)
-
 5. **Segurança de Dados**: Competência para implementar medidas de segurança para proteger os dados.
-
-![Segurado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Dados/5%20Segurado.svg)
 
 ## Área de Interesse: Esforço
 
