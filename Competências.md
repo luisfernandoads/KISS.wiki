@@ -62,7 +62,7 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 
 1. **Elicitação de Requisitos**: Habilidade para coletar e documentar os requisitos.
 2. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
-3. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
+3. **Priorização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
 4. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
 
 ***
