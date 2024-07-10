@@ -105,4 +105,4 @@ Os estados de Alfa do Método de Trabalho são:
 4. **Padronizado**: Processos são padronizados e documentados.
 5. **Avaliado**: Desempenho do método de trabalho é avaliado e monitorado.
 
-![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
+![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho.svg)
