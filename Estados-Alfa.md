@@ -39,10 +39,24 @@ Os estados de Alfa do Usuário são:
 Os estados de Alfa do Sensor incluem:
 
 1. **Identificado**: Todos os sensores necessários foram identificados e especificados.
+
+![Identificado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/1%20Identificado.svg)
+
 2. **Instalado**: Sensores foram instalados no ambiente alvo.
+
+![Instalado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/2%20Instalado.svg)
+
 3. **Operacional**: Sensores estão operando e coletando dados corretamente.
+
+![Operacional](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/3%20Operacional.svg)
+
 4. **Monitorado**: Dados dos sensores são monitorados continuamente para garantir precisão.
+
+![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/4%20Monitorado.svg)
+
 5. **Manutenido**: Sensores recebem manutenção regular para assegurar funcionalidade a longo prazo.
+
+![Manutenido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores/5%20Manutenido.svg)
 
 
 ## Solução
