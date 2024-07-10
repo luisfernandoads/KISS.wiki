@@ -38,6 +38,7 @@ O desenvolvimento de uma aplicação robusta envolve várias etapas, desde a con
 **Competências Necessárias:**
 
 1. **Análise de Requisitos**: Habilidade para definir e documentar requisitos e design da aplicação.
+![](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/1%20Concebida.svg)
 2. **Desenvolvimento de Software**: Competência em implementar a aplicação conforme os requisitos.
 3. **Testes de Software**: Capacidade de realizar testes unitários, de integração e de sistema.
 4. **Implantação de Software**: Habilidade para preparar e realizar a implantação da aplicação em produção.
