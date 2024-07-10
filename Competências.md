@@ -63,21 +63,25 @@ Os requisitos são a base de qualquer projeto de software. É essencial que seja
 
 **Competências Necessárias:**
 
-1. **Elicitação de Requisitos**: Habilidade para coletar e documentar os requisitos.
+1. **Elicitação de Requisitos**: Habilidade para coletar os requisitos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Elicitado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/1%20Elicitado.svg)
 
-2. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
+2. **Documentação de Requisitos**: Habilidade para documentar os requisitos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Documentado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/2%20Documentado.svg)
 
-3. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
+3. **Validação de Requisitos**: Competência para verificar e aprovar os requisitos com os clientes.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Validado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/3%20Validado.svg)
 
-4. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
+4. **Prioritização de Requisitos**: Habilidade para definir a importância e a ordem de implementação dos requisitos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/4%20Implementado.svg)
+
+5. **Gerenciamento de Mudanças**: Capacidade de monitorar e ajustar os requisitos conforme necessário.
+
+![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/5%20Monitorado.svg)
 
 ### Dados
 
