@@ -8,3 +8,4 @@ KISS, Kernel for IoT Systems Security é uma extensão do Kernel Essence para a 
 [Kernel](https://github.com/luisfernandoads/KISS/wiki/Kernel)
 [Áreas de Interesse](https://github.com/luisfernandoads/KISS/wiki/Áreas-de-Interesse)
 [Alfas](https://github.com/luisfernandoads/KISS/wiki/Alfas)
+[Espaço de Atividades](https://github.com/luisfernandoads/KISS/wiki/Espaço-de-Atividades)
