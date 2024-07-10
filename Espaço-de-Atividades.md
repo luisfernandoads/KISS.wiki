@@ -6,6 +6,18 @@ O Espaço de Atividades define um conjunto de atividades específicas realizadas
 
 A seguir será explicado com mais detalhes cada parte que consiste a imagem.
 
+## Área de Interesse: Cliente
+
+### Engajamento de Usuários e Sensores
+
+1. **Identificar e entender necessidades do usuário**:
+   - Definir e documentar quem são os usuários finais;
+   - Coletar e analisar necessidades e expectativas dos usuários;
+   - Envolver os usuários no processo de desenvolvimento, garantindo seu feedback contínuo.
+   
+2. **Configurar e manter sensores**:
+   - Instalar, calibrar, monitorar e realizar manutenção nos sensores para garantir seu funcionamento adequado.
+
 ## Área de Interesse: Solução
 
 ### Ciclo de Vida da Aplicação e Requisitos
