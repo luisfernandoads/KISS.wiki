@@ -66,6 +66,8 @@ Os estados de Alfa do Usuário são:
 * **Proatividade e Feedback**: Ativamente fornecem feedback detalhado e construtivo para melhorias e novos recursos. Participam de testes beta ou programas de pré-lançamento para ajudar a refinar e melhorar o sistema.
 * **Promoção e Defesa**: Recomendam o sistema a outras partes interessadas e potenciais usuários. Atuam como defensores do sistema em suas comunidades, destacando suas vantagens e benefícios.
 
+***
+
 ### Sensores
 
 ![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Sensores.svg)
@@ -126,6 +128,8 @@ Os estados de Alfa do Sensor incluem:
 * **Avaliar o desempenho e a funcionalidade atual dos sensores**: Realizar auditorias periódicas para verificar o desempenho e a precisão dos sensores e comparar os dados coletados com os benchmarks e padrões estabelecidos para identificar áreas de melhoria.
 * **Planejar e implementar atualizações de hardware e software**: Desenvolver um plano de atualização detalhado que inclua novos requisitos de hardware e software e testar as atualizações em um ambiente controlado antes de implementá-las em larga escala.
 * **Treinar a equipe de manutenção nas novas funcionalidades e procedimentos**: Conduzir sessões de treinamento para garantir que a equipe de manutenção esteja familiarizada com as novas atualizações e mudanças e fornecer documentação detalhada e guias de usuário para apoiar a equipe durante a transição.
+
+***
 
 
 ## Solução
@@ -192,6 +196,8 @@ Os estados de Alfa de Dados são:
 * **Responder rapidamente a incidentes de segurança**: Desenvolver e implementar procedimentos claros e eficazes para responder a incidentes de segurança. Isso envolve a criação de planos de resposta a incidentes, treinamento da equipe para ação imediata e a realização de simulações periódicas para garantir a prontidão da equipe em lidar com potenciais violações de segurança.
 * **Manter conformidade regulatória e normativa**: Garantir que todas as práticas de segurança e o armazenamento de dados estejam em conformidade com as regulamentações e normas aplicáveis. Isso requer o acompanhamento regular das mudanças nas leis de proteção de dados e a implementação de medidas adicionais conforme necessário para garantir a conformidade contínua.
 
+***
+
 ### Aplicação
 
 ![Aplicação](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
@@ -256,6 +262,8 @@ Os estados de Alfa da Aplicação são:
 * **Aprimorar a Segurança**: Implementar medidas adicionais de segurança conforme novas ameaças e vulnerabilidades são identificadas. Isso pode envolver atualizações de software, configurações de segurança mais rigorosas e testes de penetração regulares.
 * **Gerenciar Mudanças e Atualizações**: Planejar e implementar atualizações e melhorias na aplicação de forma controlada e com mínimo impacto nos usuários finais. Isso inclui o gerenciamento de mudanças, testes de regressão e comunicação eficaz com os clientes.
 
+***
+
 ### Requisitos
 
 ![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
@@ -316,6 +324,8 @@ Os estados de Alfa de Requisitos são:
 * **Avaliar a evolução e mudanças nos requisitos**: Monitorar continuamente as mudanças nas necessidades e expectativas dos usuários para garantir que os requisitos permaneçam relevantes e atualizados.
 * **Realizar auditorias de requisitos periodicamente**: Conduzir revisões regulares dos requisitos para garantir que eles estejam alinhados com as estratégias e objetivos organizacionais.
 * **Aprimorar e ajustar requisitos conforme necessário**: Implementar ajustes nos requisitos com base no feedback recebido e nas mudanças nas condições operacionais e tecnológicas.
+
+***
 
 ## Esforços
 Os Estados de Alfa relacionados aos Esforços destacam a importância da equipe e dos processos de trabalho.
@@ -381,6 +391,8 @@ Os estados de Alfa dos Programadores são:
 * **Coletar feedback regularmente da equipe e das partes interessadas**: Implementar um processo estruturado para coletar feedback 360°, incluindo colegas de equipe, líderes e clientes, para obter uma visão abrangente do desempenho e das competências.
 * **Identificar e implementar planos de desenvolvimento pessoal com base nas avaliações de desempenho e no feedback recebido**: Criar planos personalizados de desenvolvimento que abordem áreas de melhoria identificadas, como treinamentos específicos, mentorias ou rotação de papéis dentro do time.
 
+***
+
 ### Trabalho
 
 ![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
@@ -442,6 +454,8 @@ Os estados de Alfa do Trabalho são:
 * **Promover treinamentos contínuos para atualizar habilidades e conhecimentos da equipe**: Oferecer programas de desenvolvimento profissional contínuos, incluindo treinamentos técnicos e workshops sobre novas práticas e ferramentas.
 * **Estabelecer métricas e indicadores de desempenho para monitorar continuamente a eficácia das práticas de trabalho**: Definir e monitorar Indicadores Chave de Desempenho para avaliar continuamente a eficiência e eficácia das atividades de trabalho e ajustar conforme necessário.
 
+***
+
 ### Método de Trabalho
 
 ![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho.svg)
@@ -502,5 +516,7 @@ Os estados de Alfa do Método de Trabalho são:
 * **Estabelecer métricas e indicadores de desempenho para medir a eficácia do método de trabalho**: Definir métricas e indicadores de desempenho específicos para avaliar a eficácia dos métodos de trabalho e monitorar o desempenho ao longo do tempo.
 * **Conduzir revisões periódicas do método de trabalho para garantir que continue atendendo aos requisitos e expectativas**: Programar revisões regulares para avaliar a eficácia dos métodos de trabalho e realizar ajustes conforme necessário.
 * **Realizar auditorias de conformidade para verificar a adesão aos procedimentos estabelecidos e identificar oportunidades de melhoria**: Conduzir auditorias regulares para garantir que os procedimentos estão sendo seguidos e identificar áreas para melhorias adicionais.
+
+***
 
 [Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Espa%C3%A7o-de-Atividades)
