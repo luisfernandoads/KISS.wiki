@@ -66,4 +66,19 @@ Os estados de Alfa de Requisitos são:
 4. **Implementado**: Requisitos foram implementados no sistema, assegurando que todas as especificações sejam atendidas, especialmente os requisitos de segurança.
 5. **Monitorado**: Requisitos estão sendo monitorados continuamente para ajustes e atualizações conforme necessário, incluindo medidas adicionais de segurança.
 
-![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o.svg)
+![Requisitos](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos.svg)
+
+## Esforços
+Os Estados de Alfa relacionados aos Esforços destacam a importância da equipe e dos processos de trabalho.
+
+### Programadores
+
+Os estados de Alfa dos Programadores são:
+
+1. **Formado**: Equipe de programadores foi formada.
+2. **Treinado**: Equipe foi treinada nas ferramentas e métodos de trabalho.
+3. **Engajado**: Equipe está engajada no desenvolvimento ativo do sistema.
+4. **Coordenado**: Equipe trabalha de forma coordenada e eficiente.
+5. **Avaliado**: Desempenho da equipe é avaliado regularmente para melhorias contínuas.
+
+![Programadores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programadores.svg)
