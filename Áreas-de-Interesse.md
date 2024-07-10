@@ -41,3 +41,5 @@ Cada área aborda aspectos cruciais para o desenvolvimento e operação de um si
 **Práticas e Processos**: Métodos e práticas adotadas pela equipe para garantir um desenvolvimento eficiente e de alta qualidade, incluindo práticas de DevSecOps, revisões de código, testes de segurança, e compliance com normas e regulamentos de segurança.
 
 **Capacitação e Treinamento**: Programas de treinamento para assegurar que a equipe está atualizada com as melhores práticas de segurança e desenvolvimento de software.
+
+[Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Alfas)
