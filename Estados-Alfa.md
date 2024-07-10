@@ -6,7 +6,9 @@ Os Estados de Alfa representam as condições e características de um Alfa em u
 Os Estados de Alfa relacionados aos Clientes são fundamentais para entender como os usuários finais e os sensores interagem com o sistema.
 
 ### Usuários
+
 ![Usuários](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios.svg)
+
 Os estados de Alfa do Usuário são:
 
 1. **Reconhecido**: Identificação dos usuários finais que acessarão e utilizarão os dados.
