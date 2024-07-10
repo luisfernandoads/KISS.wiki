@@ -54,3 +54,16 @@ A seguir será explicado com mais detalhes cada parte que consiste a imagem.
 4. **Padronizar e avaliar métodos de trabalho**:
    - Documentar e garantir a conformidade com os procedimentos;
    - Medir e revisar a eficácia dos métodos implementados.
+
+### Gestão de Equipes de Programadores
+
+1. **Formar, treinar e engajar programadores**:
+   - Recrutar programadores com as habilidades necessárias;
+   - Fornecer treinamento nas ferramentas e metodologias;
+   - Definir papéis e responsabilidades.
+   
+2. **Coordenar e avaliar programadores**:
+   - Implementar práticas ágeis e monitorar o progresso;
+   - Realizar avaliações de desempenho e coletar feedback.
+
+[Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Compet%C3%AAncias)
