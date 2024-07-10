@@ -82,3 +82,15 @@ Os estados de Alfa dos Programadores são:
 5. **Avaliado**: Desempenho da equipe é avaliado regularmente para melhorias contínuas.
 
 ![Programadores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programadores.svg)
+
+### Trabalho
+
+Os estados de Alfa do Trabalho são:
+
+1. **Iniciado**: Atividades de trabalho foram iniciadas.
+2. **Executado**: Atividades de trabalho estão sendo executadas conforme planejado.
+3. **Concluído**: Atividades de trabalho foram concluídas com sucesso.
+4. **Revisado**: Atividades de trabalho são revisadas para identificar melhorias.
+5. **Otimizado**: Práticas de trabalho são otimizadas para melhor desempenho.
+
+![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
