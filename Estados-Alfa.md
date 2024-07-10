@@ -94,3 +94,15 @@ Os estados de Alfa do Trabalho são:
 5. **Otimizado**: Práticas de trabalho são otimizadas para melhor desempenho.
 
 ![Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
+
+### Método de Trabalho
+
+Os estados de Alfa do Método de Trabalho são:
+
+1. **Definido**: Método de trabalho foi definido e documentado.
+2. **Implementado**: Método de trabalho foi implementado na prática.
+3. **Melhorado**: Método de trabalho é revisado e melhorado continuamente.
+4. **Padronizado**: Processos são padronizados e documentados.
+5. **Avaliado**: Desempenho do método de trabalho é avaliado e monitorado.
+
+![Método de Trabalho](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho.svg)
