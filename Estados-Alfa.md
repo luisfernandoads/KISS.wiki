@@ -95,11 +95,24 @@ Os estados de Alfa de Dados são:
 Os estados de Alfa da Aplicação são:
 
 1. **Concebida**: Aplicação foi concebida e seu design foi finalizado.
+
+![Concebida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/1%20Concebida.svg)
+
 2. **Desenvolvida**: Aplicação foi desenvolvida e está funcional.
+
+![Desenvolvida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/2%20Desenvolvida.svg)
+
 3. **Testada**: Aplicação foi testada para garantir que atende aos requisitos.
+
+![Testada](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/3%20Testada.svg)
+
 4. **Implantada**: Aplicação foi implantada no servidor local.
+
+![Implantada](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/4%20Implantada.svg)
+
 5. **Mantida**: Aplicação está sendo mantida e atualizada conforme necessário.
 
+![Mantida](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Aplica%C3%A7%C3%A3o/5%20Mantida.svg)
 
 ### Requisitos
 
@@ -108,11 +121,24 @@ Os estados de Alfa da Aplicação são:
 Os estados de Alfa de Requisitos são:
 
 1. **Elicitado**: Requisitos funcionais e não funcionais foram coletados através de entrevistas, workshops e análise de documentos.
+
+![Elicitado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/1%20Elicitado.svg)
+
 2. **Documentado**: Requisitos foram documentados de forma clara e precisa, incluindo detalhes técnicos e de segurança.
+
+![Documentado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/2%20Documentado.svg)
+
 3. **Validado**: Requisitos foram validados com os clientes para garantir que atendam às necessidades e expectativas.
+
+![Validado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/3%20Validado.svg)
+
 4. **Implementado**: Requisitos foram implementados no sistema, assegurando que todas as especificações sejam atendidas, especialmente os requisitos de segurança.
+
+![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/4%20Implementado.svg)
+
 5. **Monitorado**: Requisitos estão sendo monitorados continuamente para ajustes e atualizações conforme necessário, incluindo medidas adicionais de segurança.
 
+![Monitorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Requisitos/5%20Monitorado.svg)
 
 ## Esforços
 Os Estados de Alfa relacionados aos Esforços destacam a importância da equipe e dos processos de trabalho.
@@ -124,11 +150,24 @@ Os Estados de Alfa relacionados aos Esforços destacam a importância da equipe 
 Os estados de Alfa dos Programadores são:
 
 1. **Formado**: Equipe de programadores foi formada.
+
+![Formado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/1%20Formado.svg)
+
 2. **Treinado**: Equipe foi treinada nas ferramentas e métodos de trabalho.
+
+![Treinado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/2%20Treinado.svg)
+
 3. **Engajado**: Equipe está engajada no desenvolvimento ativo do sistema.
+
+![Engajado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/3%20Engajado.svg)
+
 4. **Coordenado**: Equipe trabalha de forma coordenada e eficiente.
+
+![Coordenado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/4%20Coordenado.svg)
+
 5. **Avaliado**: Desempenho da equipe é avaliado regularmente para melhorias contínuas.
 
+![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Programador/5%20Avaliado.svg)
 
 ### Trabalho
 
@@ -137,11 +176,24 @@ Os estados de Alfa dos Programadores são:
 Os estados de Alfa do Trabalho são:
 
 1. **Iniciado**: Atividades de trabalho foram iniciadas.
+
+![Iniciado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/1%20Iniciado.svg)
+
 2. **Executado**: Atividades de trabalho estão sendo executadas conforme planejado.
+
+![Executado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/2%20Executado.svg)
+
 3. **Concluído**: Atividades de trabalho foram concluídas com sucesso.
+
+![Concluido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/3%20Concluido.svg)
+
 4. **Revisado**: Atividades de trabalho são revisadas para identificar melhorias.
+
+![Revisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/4%20Revisado.svg)
+
 5. **Otimizado**: Práticas de trabalho são otimizadas para melhor desempenho.
 
+![Otimizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/5%20Otimizado.svg)
 
 ### Método de Trabalho
 
@@ -150,9 +202,23 @@ Os estados de Alfa do Trabalho são:
 Os estados de Alfa do Método de Trabalho são:
 
 1. **Definido**: Método de trabalho foi definido e documentado.
+
+![Definido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/1%20Definido.svg)
+
 2. **Implementado**: Método de trabalho foi implementado na prática.
+
+![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/2%20Implementado.svg)
+
 3. **Melhorado**: Método de trabalho é revisado e melhorado continuamente.
+
+![Melhorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/3%20Melhorado.svg)
+
 4. **Padronizado**: Processos são padronizados e documentados.
+
+![Padronizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/4%20Padronizado.svg)
+
 5. **Avaliado**: Desempenho do método de trabalho é avaliado e monitorado.
+
+![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/5%20Avaliado.svg)
 
 [Próximo tópico](https://github.com/luisfernandoads/KISS/wiki/Espa%C3%A7o-de-Atividades)
