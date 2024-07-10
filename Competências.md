@@ -12,6 +12,8 @@ A seguir será explicado com mais detalhes cada parte que consiste a imagem.
 
 Para garantir que o sistema desenvolvido atenda às necessidades dos usuários finais, é crucial compreender profundamente quem são os usuários, quais são suas necessidades e como interagem com o sistema. O envolvimento contínuo dos usuários ao longo do processo de desenvolvimento é essencial para coletar feedback e fazer ajustes conforme necessário.
 
+![Usuário](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Cliente/Usu%C3%A1rio.svg)
+
 **Competências Necessárias:**
 
 1. **Pesquisa de Usuários**: Habilidade para coletar e analisar as necessidades e expectativas dos usuários.
@@ -21,6 +23,8 @@ Para garantir que o sistema desenvolvido atenda às necessidades dos usuários f
 ### Sensores
 
 Os sensores são uma parte integral de muitos sistemas, coletando dados essenciais para o funcionamento do sistema. É importante garantir que os sensores estejam corretamente instalados, mantidos e que os dados coletados sejam precisos e úteis.
+
+![Sensores](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Compet%C3%AAncias/Cliente/Sensores.svg)
 
 **Competências Necessárias:**
 
