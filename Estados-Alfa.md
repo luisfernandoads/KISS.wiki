@@ -15,22 +15,46 @@ Os estados de Alfa do Usuário são:
 
 ![Reconhecido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/1%20Reconhecido.svg)
 
+### Reconhecido -> Envolvido:
+* **Identificar os usuários finais**: Mapear e listar todos os potenciais usuários finais que utilizarão o sistema. Classificar os usuários finais de acordo com suas funções e necessidades específicas.
+* **Realizar entrevistas e pesquisas com os usuários**: Conduzir entrevistas detalhadas com os usuários para entender suas necessidades, desafios e expectativas. Distribuir pesquisas e questionários para coletar dados quantitativos e qualitativos sobre as preferências e experiências dos usuários.
+* **Documentar as necessidades e expectativas dos usuários**: Compilar e organizar todas as informações coletadas durante as entrevistas e pesquisas em um documento de requisitos de usuários. Criar perfis e personas de usuários baseados nas necessidades e expectativas documentadas para guiar o desenvolvimento do sistema.
+
 2. **Envolvido**: Usuários estão cientes do sistema e foram consultados sobre suas necessidades.
 
 ![Envolvido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/2%20Envolvido.svg)
+
+### Envolvido -> Participante:
+* **Organizar workshops e sessões de feedback com os usuários**: Planejar e realizar workshops interativos onde os usuários possam compartilhar suas experiências e sugerir melhorias. Facilitar sessões de feedback regulares para discutir funcionalidades existentes e novas ideias diretamente com os usuários.
+* **Incluir os usuários em reuniões de planejamento e revisão**: Convidar usuários representativos para participarem de reuniões de planejamento para garantir que suas necessidades e expectativas sejam consideradas desde o início. Incluir os usuários em reuniões de revisão de progresso, onde eles possam fornecer feedback contínuo e acompanhar o desenvolvimento da solução.
+* **Prototipar e validar ideias com os usuários**: Desenvolver protótipos das novas funcionalidades ou melhorias planejadas e apresentá-los aos usuários para validação. Coletar e analisar o feedback dos usuários sobre os protótipos, fazendo ajustes conforme necessário antes de iniciar o desenvolvimento completo.
 
 3. **Participante**: Usuários participam ativamente do desenvolvimento, fornecendo feedback.
 
 ![Participante](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/3%20Participante.svg)
 
+### Participante -> Satisfeito:
+* **Implementar funcionalidades baseadas no feedback dos usuários**: Realizar sessões regulares de feedback com os usuários para identificar suas necessidades e sugestões. Priorizar e desenvolver funcionalidades que atendam às principais demandas dos usuários. Comunicar aos usuários as melhorias e novas funcionalidades implementadas com base no feedback deles.
+* **Testar a solução com os usuários e coletar feedback**: Conduzir testes beta com grupos selecionados de usuários para avaliar novas funcionalidades e melhorias. Organizar sessões de teste de usabilidade para observar diretamente como os usuários interagem com a solução e identificar áreas de melhoria. Coletar feedback detalhado por meio de questionários, entrevistas e fóruns de discussão após cada fase de teste.
+* **Ajustar a solução conforme necessário para atender às necessidades dos usuários**: Analisar o feedback recebido e implementar ajustes incrementais para melhorar a experiência do usuário. Manter uma comunicação aberta com os usuários, informando-os sobre as alterações feitas e como essas mudanças abordam suas necessidades e preocupações. Continuar monitorando o uso da solução e a satisfação dos usuários, fazendo ajustes contínuos para garantir que as necessidades dos usuários sejam sempre atendidas.
+
 4. **Satisfeito**: Usuários estão satisfeitos com a solução desenvolvida e ela atende às suas necessidades.
 
 ![Satisfeito](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/4%20Satisfeito.svg)
+
+### Satisfeito -> Defensor:
+* **Demonstrar os benefícios e o valor do sistema para os usuários**: Realizar sessões de demonstração e webinars para destacar os recursos e funcionalidades avançadas do sistema que agregam valor significativo. Fornecer estudos de caso e exemplos concretos de como o sistema melhorou a eficiência e a produtividade em outras implementações. Criar materiais de marketing e documentação detalhada que expliquem claramente os benefícios do sistema e como ele resolve problemas específicos dos usuários.
+* **Treinar os usuários na utilização eficiente do sistema**: Desenvolver programas de treinamento abrangentes, incluindo tutoriais online, workshops práticos e sessões de coaching individual. Oferecer suporte contínuo e recursos educativos, como guias de uso, FAQs e vídeos tutoriais, para ajudar os usuários a se tornarem mais proficientes no uso do sistema. Implementar um sistema de mentoria, onde usuários experientes podem ajudar novos usuários a entender e utilizar o sistema de maneira eficaz.
+* **Incentivar os usuários a promoverem o sistema para outros potenciais usuários**: Criar um programa de referências onde os usuários existentes são recompensados por recomendar o sistema a novos usuários. Facilitar a criação de uma comunidade de usuários ativa e engajada, onde os usuários podem compartilhar suas experiências e histórias de sucesso. Organizar eventos e webinars onde os usuários satisfeitos podem compartilhar seus testemunhos e histórias de sucesso, incentivando outros a adotar o sistema.
 
 5. **Defensor**: Usuários promovem e apoiam a utilização do sistema.
 
 ![Defensor](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Usu%C3%A1rios/5%20Defensor.svg)
 
+### Defensor:
+* **Uso Frequente e Satisfação**: Os usuários utilizam regularmente o sistema e estão altamente satisfeitos com sua funcionalidade e desempenho. Demonstram um alto nível de confiança no sistema e sentem que ele atende ou excede suas expectativas.
+* **Proatividade e Feedback**: Ativamente fornecem feedback detalhado e construtivo para melhorias e novos recursos. Participam de testes beta ou programas de pré-lançamento para ajudar a refinar e melhorar o sistema.
+* **Promoção e Defesa**: Recomendam o sistema a outras partes interessadas e potenciais usuários. Atuam como defensores do sistema em suas comunidades, destacando suas vantagens e benefícios.
 
 ### Sensores
 
