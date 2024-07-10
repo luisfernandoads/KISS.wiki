@@ -119,23 +119,23 @@ A gestão do trabalho envolve desde o planejamento inicial até a execução e r
 
 1. **Planejamento de Projetos**: Habilidade para estabelecer metas e objetivos claros.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![aaaaaaaaaaaaaaaaaaaaaa](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/1%20Iniciado.svg)
 
 2. **Execução de Projetos**: Competência para realizar as atividades conforme planejado.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Executado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/2%20Executado.svg)
 
 3. **Revisão de Projetos**: Capacidade de revisar e validar os resultados.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Concluido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/3%20Concluido.svg)
 
 4. **Análise Pós-Projeto**: Habilidade para identificar melhorias.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Revisado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/4%20Revisado.svg)
 
 5. **Otimização de Processos**: Competência para implementar melhorias para aumentar eficiência.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Otimizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/Trabalho/5%20Otimizado.svg)
 
 ### Método de Trabalho
 
@@ -145,23 +145,23 @@ Um método de trabalho bem definido e continuamente melhorado é essencial para 
 
 1. **Definição de Processos**: Habilidade para documentar processos e procedimentos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Definido](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/1%20Definido.svg)
 
 2. **Implementação de Processos**: Competência para treinar e monitorar a aplicação dos métodos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Implementado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/2%20Implementado.svg)
 
 3. **Melhoria Contínua**: Capacidade de coletar feedback e realizar ajustes.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Melhorado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/3%20Melhorado.svg)
 
 4. **Padronização de Processos**: Habilidade para garantir a conformidade com os procedimentos.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Padronizado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/4%20Padronizado.svg)
 
 5. **Avaliação de Processos**: Competência para medir e revisar a eficácia dos métodos implementados.
 
-![aaaaaaaaaaaaaaaaaaaaaa](aaaaaaaaaaaaaaaaaaaaaa)
+![Avaliado](https://raw.githubusercontent.com/luisfernandoads/KISS/main/Modelagem/Estado%20Alfas/M%C3%A9todo%20de%20Trabalho/5%20Avaliado.svg)
 
 ### Programadores
 
